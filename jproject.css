@@ -1,0 +1,130 @@
+/* css file */
+
+.head{
+  color: rgb(255, 253, 251);
+  font-size: 70px;
+  /* .fleur-de-leah-regular { */
+  font-family: "Fleur De Leah", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+
+:root{
+  --bg:#071021; --card:#0d1722; --accent:#00eaff; --muted:#9fb3c8;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; font-family:Inter, system-ui, -apple-system, Arial, sans-serif;
+  background: linear-gradient(180deg,#071021,#051021); color:#e8f6ff;
+}
+header{padding:18px 20px; text-align:center}
+h1{margin:0; font-size:1.4rem}
+.wrap{
+  display:grid; grid-template-columns: 1fr 320px; gap:18px;
+  padding:18px; max-width:1100px; margin:0 auto;
+}
+.video-area{background:var(--card); padding:14px; border-radius:12px; box-shadow: 0 8px 30px rgba(0,0,0,0.6)}
+.video-box{position:relative; width:640px; max-width:100%; background:#000; border-radius:10px; overflow:hidden}
+video, canvas{display:block; width:100%; height:auto; border-radius:8px}
+canvas#output{position:absolute; left:0; top:0}
+.controls{margin-top:12px; display:flex; gap:8px; flex-wrap:wrap}
+.controls button{
+  background:rgba(255,255,255,0.04); border:0; padding:8px 12px; color:var(--accent); border-radius:8px; cursor:pointer;
+}
+.controls button:disabled{opacity:0.35; cursor:not-allowed}
+.settings{background:var(--card); padding:12px; border-radius:10px; height:fit-content}
+.settings h3{margin-top:0}
+.settings label{display:block; margin:10px 0; font-size:0.95rem;}
+.settings input[type=range]{width:100%}
+.hint{display:block; color:var(--muted); font-size:0.85rem; margin-top:8px}
+footer{padding:12px; text-align:center; color:var(--muted)}
+@media(max-width:920px){ .wrap{grid-template-columns:1fr} .video-box{width:100%} }
+
+
+
+
+
+/* ===========================
+   📱 Responsive Media Queries
+   =========================== */
+
+/* --- Large Tablets / Small Laptops --- */
+@media (max-width: 1024px) {
+  .head {
+    font-size: 50px;
+  }
+
+  .wrap {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .video-box {
+    width: 100%;
+  }
+}
+
+/* --- Tablets (768px) --- */
+@media (max-width: 768px) {
+  .head {
+    font-size: 42px;
+  }
+
+  header {
+    padding: 12px;
+  }
+
+  .controls button {
+    padding: 6px 10px;
+    font-size: 0.9rem;
+  }
+
+  .settings {
+    padding: 10px;
+  }
+
+  .video-area {
+    padding: 10px;
+  }
+}
+
+/* --- Mobile Phones (480px) --- */
+@media (max-width: 480px) {
+  .head {
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .wrap {
+    padding: 10px;
+  }
+
+  .controls {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .controls button {
+    width: 100%;
+    font-size: 0.85rem;
+  }
+}
+
+/* --- Small Mobile (360px) --- */
+@media (max-width: 360px) {
+  .head {
+    font-size: 28px;
+  }
+
+  .settings label {
+    font-size: 0.85rem;
+  }
+
+  .controls button {
+    padding: 6px 8px;
+  }
+}
+
+

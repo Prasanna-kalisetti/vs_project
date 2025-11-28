@@ -1,0 +1,84 @@
+<!-- html file -->
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Invisible Cloak — JS (WebCam)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="jproject.css" />
+</head>
+<body>
+  <header>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aladin&family=Fleur+De+Leah&family
+=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Ribeye+Marrow&family=Rye&display=swap" rel="stylesheet">
+
+
+    <!-- <h1>Invisible Cloak (HTML + CSS + JavaScript)</h1> -->
+
+    <h1 class="head">🪄..Step Into the Magic✨of Invisibility..🔮</h1>
+    <!-- <p>Capture background → wear red cloth → become invisible. Use sliders to tune.</p> -->
+
+    <p>📸✨Capture the background → 🧣🔴 wear the red cloak → 🪄disappear magically.--🎚️Adjust sliders for perfection.</p>
+
+  </header>
+
+  <main class="wrap">
+    <section class="video-area">
+      <div class="video-box">
+        <video id="video" autoplay playsinline muted></video>
+        <canvas id="output"></canvas>
+      </div>
+
+      <div class="controls">
+        <button id="startBtn">Start Camera</button>
+        <button id="captureBgBtn" disabled>Capture Background</button>
+        <button id="toggleEffectBtn" disabled>Enable Cloak</button>
+        <button id="snapshotBtn" disabled>Download Snapshot</button>
+      </div>
+    </section>
+
+    <aside class="settings">
+      <h3>Tuning Controls</h3>
+      <label>Hue center (red): <input id="hueCenter" type="range" min="0" max="360" value="350" /></label>
+      <div class="row">
+        <label>Hue range: <input id="hueRange" type="range" min="0" max="180" value="20" /></label>
+      </div>
+
+      <label>Saturation min: <input id="satMin" type="range" min="0" max="100" value="30" /></label>
+      <label>Value min (brightness): <input id="valMin" type="range" min="0" max="100" value="30" /></label>
+
+      <label>Smooth (mask blur): <input id="blur" type="range" min="0" max="8" value="3" /></label>
+      <small class="hint">
+        Tips: Capture background without you in frame. Use plain background & good lighting. Adjust Hue center/range until the red cloth becomes selected.
+      </small>
+    </aside>
+  </main>
+
+  <footer>
+    <small>Made with JavaScript • For best results use a bright uniform background and a red/magenta cloreactak.</small>
+
+    <h6> Developed by ~~prasanna</h6>
+
+  </footer>
+
+  <script src="jproject.js"></script>
+</body>
+</html>
+https://github.com/Prasanna-kalisetti/vs_project.git
+
+
+
+
+
+
+
+
+
+
+
+
